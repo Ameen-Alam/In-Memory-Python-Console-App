@@ -1,0 +1,26 @@
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "Phase I: In-Memory Python CLI Todo Application - The Evolution of Todo"
+readme = "README.md"
+authors = [
+    { name = "ameen-alam", email = "ameenalam202@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.0.0",
+    "mypy>=1.7.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+
+[build-system]
+requires = ["uv_build>=0.9.4,<0.10.0"]
+build-backend = "uv_build"
