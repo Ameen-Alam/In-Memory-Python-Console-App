@@ -6,8 +6,8 @@
 **Status**: Ready for Implementation
 
 **Input Documents**:
-- Specification: `specs-history/phase-1-cli/spec.md` (v1.0.0)
-- Architecture Plan: `specs-history/phase-1-cli/plan.md` (v1.0.0)
+- Specification: `specs/001-phase-1-cli/spec.md` (v1.0.0)
+- Architecture Plan: `specs/001-phase-1-cli/plan.md` (v1.0.0)
 - Constitution: `.specify/memory/constitution.md` (v1.0.0)
 
 **Test-First Mandate**: Per Constitution Section I.4, tests MUST be written FIRST (or immediately with implementation), verified to FAIL, then implementation makes them PASS (Red-Green-Refactor cycle).
@@ -1085,8 +1085,8 @@ Phase I is **COMPLETE** when:
 
 **Related Documents**:
 - Constitution: `.specify/memory/constitution.md` (v1.0.0)
-- Specification: `specs-history/phase-1-cli/spec.md` (v1.0.0)
-- Plan: `specs-history/phase-1-cli/plan.md` (v1.0.0)
+- Specification: `specs/001-phase-1-cli/spec.md` (v1.0.0)
+- Plan: `specs/001-phase-1-cli/plan.md` (v1.0.0)
 - ADRs: `/history/adr/` (pending creation)
 
 **Next Step**: `/sp.implement` to generate code following this task breakdown

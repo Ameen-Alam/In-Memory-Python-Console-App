@@ -26,7 +26,7 @@ This Constitution establishes the governing principles, standards, and invariant
 - No feature may be implemented without a complete, approved specification
 - Humans may NOT manually write feature code
 - If generated code is incorrect, refine the SPEC, not the code
-- All specifications are versioned and stored in `/specs-history/`
+- All specifications are versioned and stored in `specs/`
 - Every spec must include clear acceptance criteria and test scenarios
 
 **Violations**: Any manually-written feature code is considered non-compliant and must be regenerated through the SDD workflow.
@@ -65,11 +65,13 @@ This Constitution establishes the governing principles, standards, and invariant
 **Linkage**: All artifacts must cross-reference each other. ADRs link to specs, specs link to plans, plans link to tasks, tasks link to implementations.
 
 **Storage**:
-- ADRs → `/history/adr/`
-- Specs → `/specs-history/`
-- Plans → `/architecture/`
-- Code → `/src/`
-- Tests → `/tests/`
+- ADRs → `history/adr/`
+- Specs → `specs/<feature>/spec.md`
+- Plans → `specs/<feature>/plan.md`
+- Tasks → `specs/<feature>/tasks.md`
+- PHRs → `history/prompts/`
+- Code → `src/`
+- Tests → `tests/`
 
 ### 4. Test-First Mandate
 
@@ -231,7 +233,7 @@ Todo:
 │       ├── constitution/
 │       ├── <feature-name>/
 │       └── general/
-├── specs-history/
+├── specs/
 │   └── <feature-name>/
 │       ├── spec.md                   # Feature specification
 │       ├── plan.md                   # Architecture plan
@@ -400,17 +402,17 @@ Todo:
 **Step 2: Specify** (`/sp.specify`)
 - Write clear, testable feature specification
 - Human-authored, AI-assisted refinement
-- Stored in `/specs-history/<feature-name>/spec.md`
+- Stored in `specs/<feature-name>/spec.md`
 
 **Step 3: Plan** (`/sp.plan`)
 - AI generates architecture plan from spec
 - Identifies significant decisions requiring ADRs
-- Stored in `/specs-history/<feature-name>/plan.md`
+- Stored in `specs/<feature-name>/plan.md`
 
 **Step 4: Tasks** (`/sp.tasks`)
 - AI breaks plan into granular, testable tasks
 - Each task has clear acceptance criteria
-- Stored in `/specs-history/<feature-name>/tasks.md`
+- Stored in `specs/<feature-name>/tasks.md`
 
 **Step 5: Implement** (`/sp.implement`)
 - AI generates code from tasks
@@ -531,7 +533,7 @@ Todo:
 
 **Rules**:
 - All specs are immutable once approved
-- Changes require new version in `/specs-history/`
+- Changes require new version in `specs/`
 - Version format: `spec-v2.md`, `spec-v3.md`
 - Link to superseded versions for audit trail
 
