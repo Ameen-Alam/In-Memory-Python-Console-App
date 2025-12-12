@@ -8,7 +8,7 @@
 
 **References**:
 - Constitution: `.specify/memory/constitution.md` (v1.0.0)
-- Specification: `specs-history/phase-1-cli/spec.md` (v1.0.0)
+- Specification: `specs/001-phase-1-cli/spec.md` (v1.0.0)
 
 ---
 
@@ -990,8 +990,8 @@ uv run pytest -v
 **Section IV: Repository Structure**
 - [ ] Code in `/src/todo_cli/`
 - [ ] Tests in `/tests/unit/` and `/tests/integration/`
-- [ ] Spec in `/specs-history/phase-1-cli/`
-- [ ] Plan in `/specs-history/phase-1-cli/plan.md` (this file)
+- [ ] Spec in `/specs/001-phase-1-cli/`
+- [ ] Plan in `/specs/001-phase-1-cli/plan.md` (this file)
 - [ ] ADRs in `/history/adr/` (when created)
 - [ ] README.md and CLAUDE.md present
 
@@ -1266,7 +1266,7 @@ Upon approval of this plan:
 - Approved ADRs
 
 **Outputs**:
-- Granular task breakdown in `specs-history/phase-1-cli/tasks.md`
+- Granular task breakdown in `specs/001-phase-1-cli/tasks.md`
 - Each task with clear acceptance criteria
 - Tasks ordered by implementation phases (1-8)
 - Testable tasks with explicit validation
@@ -1315,9 +1315,9 @@ Upon approval of this plan:
 
 **Related Documents**:
 - Constitution: `.specify/memory/constitution.md` (v1.0.0)
-- Specification: `specs-history/phase-1-cli/spec.md` (v1.0.0)
+- Specification: `specs/001-phase-1-cli/spec.md` (v1.0.0)
 - ADRs: `/history/adr/0001-*.md` to `/history/adr/0004-*.md` (pending creation)
-- Tasks: `specs-history/phase-1-cli/tasks.md` (to be created)
+- Tasks: `specs/001-phase-1-cli/tasks.md` (to be created)
 
 **Change History**:
 - v1.0.0 (2025-12-07): Initial plan created from approved specification
@@ -1370,7 +1370,7 @@ todo-cli/
 │   └── prompts/
 │       └── phase-1-cli/
 │           └── 001-planning-session.prompt.md
-├── specs-history/
+├── specs/
 │   └── phase-1-cli/
 │       ├── spec.md
 │       ├── plan.md              # THIS FILE

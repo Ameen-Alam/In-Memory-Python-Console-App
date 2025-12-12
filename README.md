@@ -43,8 +43,8 @@ uv run mypy src/todo_cli/
 ## Documentation
 
 - Constitution: `.specify/memory/constitution.md`
-- Specification: `specs-history/phase-1-cli/spec.md`
-- Plan: `specs-history/phase-1-cli/plan.md`
-- Tasks: `specs-history/phase-1-cli/tasks.md`
+- Specification: `specs/001-phase-1-cli/spec.md`
+- Plan: `specs/001-phase-1-cli/plan.md`
+- Tasks: `specs/001-phase-1-cli/tasks.md`
 
 Generated with Claude Code following Spec-Driven Development.

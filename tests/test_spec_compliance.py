@@ -2,7 +2,7 @@
 Comprehensive specification compliance tests for Phase I.
 
 This test file validates all functional requirements and user stories
-defined in specs-history/phase-1-cli/spec.md
+defined in specs/001-phase-1-cli/spec.md
 """
 
 import pytest

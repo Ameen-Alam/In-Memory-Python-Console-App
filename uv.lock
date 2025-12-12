@@ -333,7 +333,7 @@ wheels = [
 ]
 
 [[package]]
-name = "todo-cli"
+name = "todo-cli-evolution"
 version = "0.1.0"
 source = { editable = "." }
 
